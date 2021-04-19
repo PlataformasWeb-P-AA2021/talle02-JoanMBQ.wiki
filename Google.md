@@ -75,8 +75,6 @@ En Google Cloud podemos encontrar productos para servicios de:
 
 <h3> Contenedores </h3>
 
-<h3> Contenedores </h3>
-
 * Google Kubernetes Engine (GKE)
 * Cloud Build
 
