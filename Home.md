@@ -14,5 +14,4 @@
 <h5 align="center"> Loja - Ecuador <br>
  Abril 2021 - Agosto 2021 </h5>
 
-***
 
