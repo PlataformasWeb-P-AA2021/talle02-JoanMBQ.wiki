@@ -5,13 +5,13 @@ Amazon Web Services (AWS) es una colección de servicios de computación en la n
 <h2 align="center"> Características </h2>
 
 * **Seguridad**
-Si bien poder procesar los datos en una infraestructura externa puede sonar muy interesante y tener beneficios en costo, el tema de seguridad puede preocupar. AWS cuenta con certificaciones y auditorias, tales como: PCI DSS nivel 1, FISMA Moderate, HIPAA Y SOC 1, ISO 27001 y auditoria SOC 2, que hacen que sea 100% confiable.
+AWS está diseñado para ser el entorno de informática en la nube más flexible y seguro disponible en la actualidad. Su infraestructura principal se creó para cumplir con los requisitos de seguridad del ejército, los bancos internacionales y otras organizaciones que deben cumplir requisitos de confidencialidad estrictos.
 
-* **Bases de datos**
-Para los negocios actuales, es de gran importancia tener un acceso rápido y confiable a los datos, para ello requieren almacenarlos y gestionarlos. AWS permite acceder a bases de datos como MySQL, Oracle, Aurora, PostgreSQL, SQL Server, MongoDB….
+* **Mayor funcionalidad**
+AWS cuenta con una cantidad de servicios y de características incluidas en ellos que supera la de cualquier otro proveedor de la nube, ofreciendo desde tecnologías de infraestructura como cómputo, almacenamiento y bases de datos hasta tecnologías emergentes como aprendizaje automático e inteligencia artificial, lagos de datos y análisis e internet de las cosas.
 
-* **Bajo costo**
-Al lograr una conexión con la nube, los negocios no deberán hacer una inversión en infraestructura grande, por ello, sus costos serán menores. Además, AWS ha logrado ser cada vez más eficiente, sacando provecho de las economías de escala y logran reducir sus costos y transfieren esos ahorros a los costes de sus clientes.
+* **Ritmo de innovación más rápido**
+Continuamente se acelera el ritmo de innovación para inventar tecnologías completamente nuevas que usted puede utilizar para transformar negocios.
 
 * **Accesibilidad**
 Uno de los aspectos más relevantes de AWS es lo fácil que es acceder a este y encontrar servicios que puedan absorber la carga de trabajo que se le pide. Además, AWS se adapta rápidamente a las necesidades del mercado, por lo que la llegada de nuevos servicios a AWS es continua.
@@ -24,59 +24,59 @@ Los CPDs de AWS están diseñados para continuar trabajando en las peores contin
 
 <h2 align="center"> Tipos y Productos </h2>
 
-En AWS podemos encontrar productos para servicios como:
+En AWS podemos encontrar productos para servicios de:
 
-* Análisis
+* [Análisis](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-an%C3%A1lisis-)
 
-* Integración de aplicaciones
+* [Integración de aplicaciones](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-integraci%C3%B3n-de-aplicaciones-)
 
-* Administración de costos de AWS
+* [Administración de costos de AWS](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-administraci%C3%B3n-de-costos-de-aws-)
 
-* Blockchain
+* [Blockchain](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-blockchain-)
 
-* Aplicaciones empresariales
+* [Aplicaciones empresariales](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-aplicaciones-empresariales-)
 
-* Informática
+* [Informática](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-inform%C3%A1tica-)
 
-* Contenedores
+* [Contenedores](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-contenedores-)
 
-* Integración con clientes
+* [Integración con clientes](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-integraci%C3%B3n-con-clientes-)
 
-* Base de datos
+* [Base de datos](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-base-de-datos-)
 
-* Herramientas para desarrolladores
+* [Herramientas para desarrolladores](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-herramientas-para-desarrolladores-)
 
-* Informática para usuarios finales
+* [Informática para usuarios finales](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-inform%C3%A1tica-para-usuarios-finales-)
 
-* Servicios de frontend web y móviles
+* [Servicios de frontend web y móviles](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-servicios-de-frontend-web-y-m%C3%B3viles-)
 
-* Game Tech
+* [Game Tech](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-servicios-de-frontend-web-y-m%C3%B3viles-)
 
-* Internet de las cosas
+* [Internet de las cosas](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-internet-de-las-cosas-)
 
-* Machine Learning
+* [Machine Learning](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-machine-learning-)
 
-* Administración y dirección
+* [Administración y dirección](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-administraci%C3%B3n-y-direcci%C3%B3n-)
 
-* Servicios Multimedia
+* [Servicios Multimedia](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-servicios-multimedia-)
 
-* Migración y transferencia
+* [Migración y transferencia](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-migraci%C3%B3n-y-transferencia-)
 
-* Redes y entrega de contenido
+* [Redes y entrega de contenido](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-redes-y-entrega-de-contenido-)
 
-* Tecnología cuántica
+* [Tecnología cuántica](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-tecnolog%C3%ADa-cu%C3%A1ntica-)
 
-* Robótica
+* [Robótica](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-rob%C3%B3tica-)
 
-* Satélite
+* [Satélite](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-sat%C3%A9lite-)
 
-* Seguridad, identidad y conformidad
+* [Seguridad, identidad y conformidad](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-seguridad-identidad-y-conformidad-)
 
-* Tecnología sin servidor
+* [Tecnología sin servidor](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-tecnolog%C3%ADa-sin-servidor-)
 
-* Almacenamiento
+* [Almacenamiento](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-almacenamiento-)
 
-* VR & AR
+* [VR & AR](https://github.com/PlataformasWeb-P-AA2021/talle02-JoanMBQ/wiki/Amazon#-vr--ar-)
 
 <h3> Análisis </h3>
 
