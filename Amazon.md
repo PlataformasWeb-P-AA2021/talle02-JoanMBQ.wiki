@@ -5,21 +5,27 @@ Amazon Web Services (AWS) es una colección de servicios de computación en la n
 <h2 align="center"> Características </h2>
 
 * **Seguridad**
+
 AWS está diseñado para ser el entorno de informática en la nube más flexible y seguro disponible en la actualidad. Su infraestructura principal se creó para cumplir con los requisitos de seguridad del ejército, los bancos internacionales y otras organizaciones que deben cumplir requisitos de confidencialidad estrictos.
 
 * **Mayor funcionalidad**
+
 AWS cuenta con una cantidad de servicios y de características incluidas en ellos que supera la de cualquier otro proveedor de la nube, ofreciendo desde tecnologías de infraestructura como cómputo, almacenamiento y bases de datos hasta tecnologías emergentes como aprendizaje automático e inteligencia artificial, lagos de datos y análisis e internet de las cosas.
 
 * **Ritmo de innovación más rápido**
+
 Continuamente se acelera el ritmo de innovación para inventar tecnologías completamente nuevas que usted puede utilizar para transformar negocios.
 
 * **Accesibilidad**
+
 Uno de los aspectos más relevantes de AWS es lo fácil que es acceder a este y encontrar servicios que puedan absorber la carga de trabajo que se le pide. Además, AWS se adapta rápidamente a las necesidades del mercado, por lo que la llegada de nuevos servicios a AWS es continua.
 
 * **Visibilidad y gobernanza**
+
 Si bien AWS es el proveedor de la infraestructura, sigue siendo posible y fácil para la empresa auditar, controlar, administrar, con el objetivo de mantener una correcta gobernanza sobre sus datos. Esto les permite a los partners acceder rápidamente a la información y, por tanto, actuar más rápido.
 
 * **Resiliencia**
+
 Los CPDs de AWS están diseñados para continuar trabajando en las peores contingencias. Se pueden diseñar infraestructuras con un 99.99999% de tiempo en línea (¡menos de 4 segundos de parada por año!)
 
 <h2 align="center"> Tipos y Productos </h2>
